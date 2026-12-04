@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:31:59.663654+00:00",
+  "generated_at": "2026-12-04T04:01:04.672382+00:00",
   "sessions": {
     "2026-05-26|Situational Awareness for Early Childhood Professionals": {
       "attendees": [
@@ -2570,6 +2570,12 @@
           "sent_at": "2026-12-04T03:31:37.546056+00:00"
         },
         {
+          "drive_pdf_url": "https://drive.google.com/file/d/1qXfwB1Sj4YcWce8Xh5QG2vNmIOoSXsks/view?usp=drivesdk",
+          "name": "Noelia Zaragoza",
+          "resend_id": "01a23f36-2c0d-7095-abd6-1afd27dc41a9",
+          "sent_at": "2026-12-04T04:00:47.302656+00:00"
+        },
+        {
           "drive_pdf_url": "https://drive.google.com/file/d/1eBVISpFDnjKcpYvmMwoILyMzMV6PqRmq/view?usp=drivesdk",
           "name": "Sahar Reyes",
           "resend_id": "01a23f1a-db0f-7c5a-bd12-75b72663df1f",
@@ -2594,7 +2600,7 @@
           "sent_at": "2026-12-04T03:31:02.550704+00:00"
         }
       ],
-      "cert_count": 20,
+      "cert_count": 21,
       "cert_error_count": 0,
       "cert_pending_count": 0,
       "course": "Active Threat Preparedness for Early Childhood Programs",
@@ -2602,7 +2608,7 @@
       "date": "2026-12-03",
       "drive_folder_url": "https://drive.google.com/drive/folders/1teGbBfXI59aTpqWC75ljiniVSiFVnacL",
       "errors": [],
-      "sign_in_count": 20
+      "sign_in_count": 21
     },
     "2026-12-03|Fire Safety for Early Childhood Programs": {
       "attendees": [
