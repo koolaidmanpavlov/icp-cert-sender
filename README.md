@@ -85,6 +85,36 @@ Columns A–N are the original form columns. We added:
 - O: `cert_sent` (cron writes ISO timestamp + Resend ID when sent)
 - P: `cert_send_error` (cron writes error message if send fails)
 
+`cert_sent` means a certificate was issued. Do not type a note there to silence the digest.
+
+## Daily digest
+
+`.github/workflows/daily-digest.yml` runs at 13:00 UTC and emails andy@icp.us from info@learn.icp.us.
+
+The email includes yesterday's sessions, plus unresolved issues the digest has not reported before (cert send errors, sign-ins whose training name matches no course, and active scheduler courses with no certificate settings). If yesterday had no sign-ins and there are no new issues, it sends nothing.
+
+Issue keys already reported are stored in `data/digest_state.json`. The workflow commits that file after a run. Leave it alone; the next run rewrites it.
+
+### Acknowledging a reviewed row
+
+To stop the digest from listing a row you have reviewed, add an entry to `data/digest_acks.json` and commit it to `main` before the next 13:00 UTC run:
+
+```json
+{
+  "sheet_row": 1643,
+  "email": "person@example.com",
+  "reason": "Duplicate. Certificate already sent on row 1653."
+}
+```
+
+The match is the sheet row number plus the email, case-insensitive. `name`, `date`, `training`, and `reason` are notes for the next person reading the file.
+
+This is suppression for the digest only. `send_certs.py` does not read `digest_acks.json`, so acknowledging a row does not send a certificate, does not write `cert_sent` or `cert_send_error`, and does not change column L. Add a training name to `courses.json` or the scheduler course list only when those attendees should receive certificates. That is what causes a send.
+
+Rows that were repeating on the digest as of 2026-12-17 are already in the file: Rosa Miranda's duplicate Safety Summit sign-in (row 1643; she re-signed on row 1653 and the certificate went out that day), three Safety Summit rows typed as Other (1640, 1641, 1646), and the HSMC Milford sign-ins for Tabletop Exercise and Train the Trainer for Active Threat Preparedness (rows 1654–1686, skipping the rows that already received a different course's certificate).
+
+Tests: `python3 -m unittest tests.test_digest` (no network, no email).
+
 ## Manual trigger
 
 Cron runs every 15 min, but cron timing on GitHub Actions can drift by 5–20 min during peak hours. To force a run:
