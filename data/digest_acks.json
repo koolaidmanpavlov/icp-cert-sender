@@ -1,0 +1,330 @@
+{
+  "note": "Rows here are hidden from the ICP Cert Digest. Matching is sheet_row + email (case-insensitive). Acknowledging does not send a certificate, does not write cert_sent or cert_send_error, and does not change the training name. send_certs.py does not read this file. To clear a future issue, add an object with sheet_row, email, and reason, then commit to main. See the README.",
+  "acknowledged": [
+    {
+      "sheet_row": 1640,
+      "email": "silviaandrade19224@gmail.com",
+      "name": "Silvia Andrade",
+      "date": "2026-10-13",
+      "training": "Other",
+      "kind": "unknown",
+      "reason": "Safety Summit sign-in on 2026-10-13 with the training typed as Other (Estrellitas Montessori staff). Reviewed 2026-12-17. This row is not a certificate course, so no certificate is sent. Do not change column L and do not add Other to courses.json."
+    },
+    {
+      "sheet_row": 1641,
+      "email": "normamiranda0001@gmail.com",
+      "name": "Norma Pinzon",
+      "date": "2026-10-13",
+      "training": "Other",
+      "kind": "unknown",
+      "reason": "Safety Summit sign-in on 2026-10-13 with the training typed as Other (Estrellitas Montessori staff). Reviewed 2026-12-17. This row is not a certificate course, so no certificate is sent. Do not change column L and do not add Other to courses.json."
+    },
+    {
+      "sheet_row": 1643,
+      "email": "daisymiranda2012@gmail.com",
+      "name": "Rosa Miranda",
+      "date": "2026-10-13",
+      "training": "Safety Summit",
+      "kind": "error",
+      "reason": "Duplicate Safety Summit sign-in on 2026-10-13. The confirm-email cell was typed daisymirnada2012@gmail.com (mirnada), so the sender recorded email mismatch and did not send. Rosa re-signed on row 1653 the same day with a matching email and the certificate was sent (2026-10-13T19:01:03Z, resend 01a136a3-b1ff-7e14-8855-166520153aea). Acknowledged 2026-12-17. Do not resend.",
+      "error": "email mismatch"
+    },
+    {
+      "sheet_row": 1646,
+      "email": "emperatrizc652@gmail.com",
+      "name": "Dalila Castillo",
+      "date": "2026-10-13",
+      "training": "Other",
+      "kind": "unknown",
+      "reason": "Safety Summit sign-in on 2026-10-13 with the training typed as Other (Estrellitas Montessori staff). Reviewed 2026-12-17. This row is not a certificate course, so no certificate is sent. Do not change column L and do not add Other to courses.json."
+    },
+    {
+      "sheet_row": 1654,
+      "email": "SMcKeon@hsmc.org",
+      "name": "Sean McKeon",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1655,
+      "email": "jsouza@hsmc.org",
+      "name": "James Souza",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1656,
+      "email": "PBrandt@beaconservices.org",
+      "name": "Patrick Brandt",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1657,
+      "email": "acutting@beaconservices.org",
+      "name": "Alicen Cutting",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1658,
+      "email": "AMuehlberger@beaconservices.org",
+      "name": "Amy Muehlberger",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1660,
+      "email": "clafrance@criterionchild.com",
+      "name": "Carol LaFrance",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1661,
+      "email": "Srapoza@beaconservices.org",
+      "name": "Susan Rapoza",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1662,
+      "email": "tcornell@hsmc.org",
+      "name": "Tara Cornell",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1663,
+      "email": "Lrenaud@criterionchild.com",
+      "name": "Lianne Renaud",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1664,
+      "email": "SMcKeon@hsmc.org",
+      "name": "Sean McKeon",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1665,
+      "email": "acaviness@evergreenctr.org",
+      "name": "Allie Caviness",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1666,
+      "email": "Abillings@beaconservices.org",
+      "name": "Andrea Billings Andrea Billings",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1667,
+      "email": "PBrandt@beaconservices.org",
+      "name": "Patrick Brandt",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1668,
+      "email": "Ezeibig@evergreenctr.org",
+      "name": "Elizabeth Zeibig",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1669,
+      "email": "Lrenaud@criterionchild.com",
+      "name": "Lianne Renaud",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1670,
+      "email": "sowusuafriyie@evergreenctr.org",
+      "name": "Sylvester Owusuafriyie",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1671,
+      "email": "clafrance@criterionchild.com",
+      "name": "Carol LaFrance",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1672,
+      "email": "kstorey@evergreenctr.org",
+      "name": "Kristen Storey",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1673,
+      "email": "Jvedora@evergreenctr.org",
+      "name": "Joe Vedora",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1674,
+      "email": "Mwcjohnson@criterionchild.com",
+      "name": "Maggie Johnson",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1675,
+      "email": "tcornell@hsmc.org",
+      "name": "Tara Cornell",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1676,
+      "email": "jalbisneal@evergreenctr.org",
+      "name": "Jen Neal",
+      "date": "2026-11-09",
+      "training": "Train the Trainer for Active Threat Preparedness",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Train the Trainer for Active Threat Preparedness'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1677,
+      "email": "SMcKeon@hsmc.org",
+      "name": "Sean McKeon",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1678,
+      "email": "jalbisneal@evergreenctr.org",
+      "name": "Jen Neal",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1679,
+      "email": "jsouza@hsmc.org",
+      "name": "James Souza",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1680,
+      "email": "tcornell@hsmc.org",
+      "name": "Tara Cornell",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1681,
+      "email": "mgauthier@evergreenctr.org",
+      "name": "Michael Gauthier",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1682,
+      "email": "acaviness@evergreenctr.org",
+      "name": "Allie Caviness",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1683,
+      "email": "EZeibig@evergreenctr.org",
+      "name": "Elizabeth zeibig Elizabeth zeibig",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1684,
+      "email": "Cliffrcabral@gmail.com",
+      "name": "Cliff Cabral",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1685,
+      "email": "Lgordon@evergreenctr.org",
+      "name": "Leslie Gordon",
+      "date": "2026-11-09",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-09 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    },
+    {
+      "sheet_row": 1686,
+      "email": "Srapoza@beaconservices.org",
+      "name": "Susan Rapoza",
+      "date": "2026-11-10",
+      "training": "Tabletop Exercise",
+      "kind": "unknown",
+      "reason": "HSMC Milford in-person day, signed in 2026-11-10 as 'Tabletop Exercise'. Reviewed 2026-12-17. This training name is not a certificate course. Acknowledging does not add it to courses.json and does not send a certificate. Do not change column L."
+    }
+  ]
+}

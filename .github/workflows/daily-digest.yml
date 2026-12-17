@@ -2,13 +2,25 @@ name: Daily cert-delivery digest
 
 on:
   schedule:
-    # 13:00 UTC = 9 AM EDT / 8 AM EST. Sends Andy a morning recap of yesterday.
+    # 13:00 UTC = 9 AM EDT / 8 AM EST. Sends Andy a morning recap of yesterday
+    # only when that day had sign-ins or there is a new unresolved issue.
     - cron: "0 13 * * *"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the digest decision without emailing or updating reported-issue state"
+        type: boolean
+        default: false
+
+# A manual dispatch shouldn't race the morning cron. Both runs are harmless
+# (the second finds the same rows) but only one should commit digest state.
+concurrency:
+  group: daily-cert-digest
+  cancel-in-progress: false
 
 permissions:
   id-token: write       # required for WIF OIDC token
-  contents: read
+  contents: write       # required to commit data/digest_state.json
 
 env:
   SHEET_ID: 1Z0dpILZColNERZU1t2XFImXX6cYTPT_vrkbJKpupaFs
@@ -41,4 +53,44 @@ jobs:
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           DIGEST_TO_EMAIL: andy@icp.us
+          DIGEST_DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: python digest.py
+
+      - name: Commit digest state if changed
+        if: ${{ !inputs.dry_run }}
+        # Bookkeeping only. The email was already sent (or skipped) above.
+        # digest_state.json is the set of issue keys already reported. If a
+        # push races, reapply this run's file onto origin/main.
+        continue-on-error: true
+        run: |
+          if [ ! -f data/digest_state.json ]; then
+            echo "data/digest_state.json missing; nothing to commit"
+            exit 0
+          fi
+          git config user.name "icp-cert-sender bot"
+          git config user.email "actions@github.com"
+          git add data/digest_state.json
+          if git diff --cached --quiet; then
+            echo "digest state unchanged"
+            exit 0
+          fi
+          git commit -m "Update cert digest reported-issue state"
+          cp data/digest_state.json "$RUNNER_TEMP/digest_state.json"
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt) - reapplying onto origin/main"
+            git fetch origin main || exit 1
+            git reset --hard origin/main || exit 1
+            cp "$RUNNER_TEMP/digest_state.json" data/digest_state.json
+            git add data/digest_state.json
+            if git diff --cached --quiet; then
+              echo "digest state already current on origin; nothing to push"
+              exit 0
+            fi
+            git commit -m "Update cert digest reported-issue state"
+          done
+          echo "could not push digest state after 3 attempts" >&2
+          exit 1
