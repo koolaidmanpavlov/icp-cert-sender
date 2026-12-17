@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:31:24.648661+00:00",
+  "generated_at": "2026-12-17T01:31:25.898874+00:00",
   "sessions": {
     "2026-05-26|Situational Awareness for Early Childhood Professionals": {
       "attendees": [
@@ -2628,6 +2628,67 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1NpQv-FoBxGfD76Srb5gDRifU-a3kCT-U",
       "errors": [],
       "sign_in_count": 1
+    },
+    "2026-12-16|Cybersecurity for Early Childhood Programs": {
+      "attendees": [
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/1ImqFu26aLi4_R_RLVDTNpClubN6giPwK/view?usp=drivesdk",
+          "name": "Barbara Jacques",
+          "resend_id": "01a2819f-a82f-703c-8f6f-af7c39ffdbb4",
+          "sent_at": "2026-12-17T01:30:55.966947+00:00"
+        },
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/1rsisN-6AkLBxfJEopptbvhnPWi2kVGcy/view?usp=drivesdk",
+          "name": "Keistine Kim",
+          "resend_id": "01a2819f-81db-78aa-bca6-1f7839e8ea66",
+          "sent_at": "2026-12-17T01:30:47.792248+00:00"
+        },
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/1C1HVj3UfJhxEB-LROSKbI6CAZvnyPDqh/view?usp=drivesdk",
+          "name": "Keyounah Adams",
+          "resend_id": "01a2819f-bcf6-7d58-83e2-f68395c21a19",
+          "sent_at": "2026-12-17T01:31:01.090970+00:00"
+        },
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/1d6wJhmW4cb7YSXuYjxxQTHz1mu9tYm3i/view?usp=drivesdk",
+          "name": "Kristine Kim",
+          "resend_id": "01a2819f-d14a-730c-b3ae-eb1aa45734b4",
+          "sent_at": "2026-12-17T01:31:06.390714+00:00"
+        },
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/1IVl-x8w2GUf6uwOOLNLY4QPP2D5ctikR/view?usp=drivesdk",
+          "name": "Mabel Lopez",
+          "resend_id": "01a2819f-c68f-7735-a829-108606a2f739",
+          "sent_at": "2026-12-17T01:31:03.824029+00:00"
+        },
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/12YHTXAdBSECXfaXpPQDmBXmGECWgujg3/view?usp=drivesdk",
+          "name": "Roza Sharifi",
+          "resend_id": "01a2819f-b29e-783c-8fc9-9152ab61455f",
+          "sent_at": "2026-12-17T01:30:58.665949+00:00"
+        },
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/1gcn2bSgT-9XIOCVlCs4DJt2rju6DfrnK/view?usp=drivesdk",
+          "name": "Seema Regmi",
+          "resend_id": "01a2819f-9e09-7831-aefe-f15b113baaa3",
+          "sent_at": "2026-12-17T01:30:53.332348+00:00"
+        },
+        {
+          "drive_pdf_url": "https://drive.google.com/file/d/1MJcoyl2ynCyJjkpIeRXHzy8rgpmEWRA0/view?usp=drivesdk",
+          "name": "Tiffany Harris",
+          "resend_id": "01a2819f-9245-70cb-9280-082879bb5b25",
+          "sent_at": "2026-12-17T01:30:50.715240+00:00"
+        }
+      ],
+      "cert_count": 8,
+      "cert_error_count": 0,
+      "cert_pending_count": 0,
+      "course": "Cybersecurity for Early Childhood Programs",
+      "course_slug": "cybersecurity-for-early-childhood-programs",
+      "date": "2026-12-16",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1rtbXvO_20m7KuWOygC4E9cDrsXFWOAEs",
+      "errors": [],
+      "sign_in_count": 8
     }
   },
   "unknown_course_rows": [
